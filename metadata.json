@@ -1,0 +1,7 @@
+{
+  "name": "Godigi Agency Project Briefing AI",
+  "description": "An intelligent assistant to guide users through creating a detailed project brief using voice or text. The application uses AI to analyze requirements and generate comprehensive project documentation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
